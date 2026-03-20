@@ -13,5 +13,5 @@ This repository contains my notes and practice while learning ROS.
 My goal is to understand how ROS works and apply it to real robotics projects.
 
 ## Environment
-- Ubuntu 24.04
-- ROS 2 Jazzy Jalisco
+- Ubuntu 22.04.5
+- ROS 2 Humble
